@@ -1,0 +1,334 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIRE COMPANION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #feffdd;
+      --text: #1A2B24;
+      --primary-dark: #14322C;
+      --primary-deep: #234234;
+      --primary-sage: #6B8E5A;
+      --accent-brown: #8C6D4F;
+      --accent-tan: #B5A57A;
+      --line: #D8D3C4;
+      --muted: #5C5C5C;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Roboto", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* Header */
+    .top-bar {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 28px 40px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .top-bar h1 {
+      font-size: 13px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--text);
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px;
+    }
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 48px;
+    }
+    .hero h2 {
+      margin-top: 28px;
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--primary-dark);
+    }
+    .hero .tagline {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--muted);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    /* Navigation Links */
+    .hero-links {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      max-width: 720px;
+      margin: 28px auto 0;
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .hero-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 0 8px;
+      color: var(--primary-sage);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .hero-links a:hover {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+    /* Content Sections */
+    section {
+      text-align: center;
+      margin-bottom: 56px;
+      padding: 0 20px;
+    }
+    section h3 {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--primary-sage);
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+    section h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 18px;
+    }
+    section p {
+      max-width: 620px;
+      width: 100%;
+      margin: 0 auto 16px;
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.8;
+      text-align: left;
+    }
+    /* Images */
+    .section-image {
+      display: block;
+      width: 100%;
+      max-width: 720px;
+      height: auto;
+      margin: 24px auto 0;
+    }
+    .hero-image {
+      display: block;
+      width: 100%;
+      max-width: 720px;
+      height: auto;
+      margin: 0 auto;
+    }
+    .bottom-image {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 40px;
+      border-top: 1px solid var(--line);
+    }
+    .bottom-image img {
+      display: block;
+      width: 100%;
+      max-width: 720px;
+      height: auto;
+      margin: 0 auto;
+    }
+    /* Footer */
+    footer {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 32px 48px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    footer p {
+      margin-top: 8px;
+    }
+    footer a {
+      color: var(--primary-sage);
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+    /* Responsive */
+    @media (max-width: 720px) {
+      main {
+        padding: 24px;
+      }
+      .top-bar {
+        padding: 20px 24px 14px;
+      }
+      .hero h2 {
+        font-size: 26px;
+      }
+      section h2 {
+        font-size: 20px;
+      }
+      section {
+        padding: 0 8px;
+      }
+      .hero-links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px 8px;
+        font-size: 10px;
+        max-width: 420px;
+      }
+      section p {
+        font-size: 14px;
+        line-height: 1.8;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="top-bar">
+    <h1>MIRE COMPANION</h1>
+  </header>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <img
+        class="hero-image"
+        src="image/main.jpg"
+        alt="Mire Companion main prototype"
+      />
+      <h2>Mire Companion</h2>
+      <p class="tagline">
+        A Quiet Companion for Wetland Patrol
+      </p >
+      <!-- Navigation -->
+      <nav class="hero-links">
+        <a href=" ">What It Is</a >
+        <a href="#for">Who It's For</a >
+        <a href="#how">How It Works</a >
+        <a href="#made">How It Was Made</a >
+      </nav>
+    </section>
+    <!-- What It Is -->
+    <section id="what">
+      <h3>Overview</h3>
+      <h2>What It Is</h2>
+      <p>
+        Mire Companion, also called the Lookout, is a small interactive object built for people moving through wetland environments.
+        It uses a gentle screen, soft light, and quiet sound to create low-stimulation presence during solo patrols.
+      </p >
+      <p>
+        The design system follows a restrained palette of deep greens, warm browns, and muted beiges, reflecting the wetland
+        without overwhelming the user.
+      </p >
+      <img
+        class="section-image"
+        src="image/what%20it%20is.jpg"
+        alt="What Mire Companion is"
+      />
+    </section>
+    <!-- Who It's For -->
+    <section id="for">
+      <h3>Target User</h3>
+      <h2>Who It's For</h2>
+      <p>
+        It is designed for solitary wetland guardians, people in their twenties and thirties who spend long hours in remote natural areas.
+        The system prioritises calm, reassuring interaction rather than complex technological features.
+      </p >
+      <img
+        class="section-image"
+        src="image/user.jpg"
+        alt="Mire Companion target user"
+      />
+    </section>
+    <!-- How It Works -->
+    <section id="how">
+      <h3>Interaction Logic</h3>
+      <h2>How It Works</h2>
+      <p>
+        The Lookout communicates through short text, soft ambient light, and subtle audio cues. The LCD displays calm messages,
+        the lighting wraps gently around the form, and sound remains quiet enough to preserve the surrounding wetland atmosphere.
+      </p >
+      <img
+        class="section-image"
+        src="image/work.jpg"
+        alt="How Mire Companion works"
+      />
+    </section>
+    <!-- The Remix -->
+    <section id="remix">
+      <h3>Method</h3>
+      <h2>The Remix</h2>
+      <p>
+        This prototype is remixed from Arduino-based starter projects. Simple electronics are redesigned into a soft,
+        thoughtful object that prioritises connection rather than technical spectacle.
+      </p >
+    </section>
+    <!-- How It Was Made -->
+    <section id="made">
+      <h3>Prototype</h3>
+      <h2>How It Was Made</h2>
+      <p>
+        The enclosure is hand-shaped wood with an Arduino board, LCD screen, soft lighting modules, and a small speaker.
+        The form was developed through sketching and physical modeling, while behaviour was programmed through Arduino.
+      </p >
+      <img
+        class="section-image"
+        src="image/made.jpg"
+        alt="Mire Companion making process"
+      />
+    </section>
+    <!-- Final Image -->
+    <div class="bottom-image">
+      <img
+        src="image/C3.jpg"
+        alt="Mire Companion final project detail"
+      />
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer>
+    Chloe Zhang
+    <p>INTD 216, Emily Carr University, Fall 2026</p >
+    <p>Hand-coded in HTML and CSS</p >
+    <p>
+      <a
+        href="https://github.com/YOUR-USERNAME/mire-companion"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Source on GitHub
+      </a >
+    </p >
+  </footer>
+</body>
+</html>
